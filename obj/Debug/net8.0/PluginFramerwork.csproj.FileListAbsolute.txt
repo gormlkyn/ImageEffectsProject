@@ -1,0 +1,14 @@
+C:\VetcoProject\PluginFramerwork\bin\Debug\net8.0\PluginFramerwork.exe
+C:\VetcoProject\PluginFramerwork\bin\Debug\net8.0\PluginFramerwork.deps.json
+C:\VetcoProject\PluginFramerwork\bin\Debug\net8.0\PluginFramerwork.runtimeconfig.json
+C:\VetcoProject\PluginFramerwork\bin\Debug\net8.0\PluginFramerwork.dll
+C:\VetcoProject\PluginFramerwork\bin\Debug\net8.0\PluginFramerwork.pdb
+C:\VetcoProject\PluginFramerwork\obj\Debug\net8.0\PluginFramerwork.GeneratedMSBuildEditorConfig.editorconfig
+C:\VetcoProject\PluginFramerwork\obj\Debug\net8.0\PluginFramerwork.AssemblyInfoInputs.cache
+C:\VetcoProject\PluginFramerwork\obj\Debug\net8.0\PluginFramerwork.AssemblyInfo.cs
+C:\VetcoProject\PluginFramerwork\obj\Debug\net8.0\PluginFramerwork.csproj.CoreCompileInputs.cache
+C:\VetcoProject\PluginFramerwork\obj\Debug\net8.0\PluginFramerwork.dll
+C:\VetcoProject\PluginFramerwork\obj\Debug\net8.0\refint\PluginFramerwork.dll
+C:\VetcoProject\PluginFramerwork\obj\Debug\net8.0\PluginFramerwork.pdb
+C:\VetcoProject\PluginFramerwork\obj\Debug\net8.0\PluginFramerwork.genruntimeconfig.cache
+C:\VetcoProject\PluginFramerwork\obj\Debug\net8.0\ref\PluginFramerwork.dll
